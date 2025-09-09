@@ -1,0 +1,26 @@
+[
+    {
+        "email": "test2@gmail.com",
+        "name": "111111",
+        "password_hash": "bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a",
+        "created_at": "2025-09-08T11:03:31.501585"
+    },
+    {
+        "email": "test4@gmail.com",
+        "name": "John",
+        "password_hash": "bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a",
+        "created_at": "2025-09-09T14:15:55.985942"
+    },
+    {
+        "email": "test2@mail.com",
+        "name": "Rmn",
+        "password_hash": "bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a",
+        "created_at": "2025-09-09T15:05:05.749582"
+    },
+    {
+        "email": "test@gmail.com",
+        "name": "Jeremy",
+        "password_hash": "bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a",
+        "created_at": "2025-09-10T00:20:26.042033"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "name": "The Alchemist",
+        "price": 10,
+        "desc": "Paulo Coelho's inspirational novel"
+    },
+    {
+        "name": "1984",
+        "price": 12,
+        "desc": "George Orwell\u2019s dystopian classic"
+    },
+    {
+        "name": "Harry Potter",
+        "price": 15,
+        "desc": "Magical fantasy novel by J.K. Rowling"
+    },
+    {
+        "name": "Atomic Habits",
+        "price": 14,
+        "desc": "James Clear\u2019s guide to building good habits"
+    },
+    {
+        "name": "test book 2",
+        "price": 14,
+        "desc": "just a test book 2"
+    },
+    {
+        "name": "new test book",
+        "price": 200,
+        "desc": "just a new test book"
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Cheesecake",
+       "price": 4, 
+       "desc": "Creamy baked cheesecake with berries"
+      },
+      {
+        "name": "Muffins",
+        "price": 3, 
+        "desc": "Soft chocolate chip muffins"
+      },
+      {
+       "name": "Croissants",
+       "price": 3, 
+       "desc": "Buttery French croissants"
+      }
+      
+]

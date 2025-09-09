@@ -1,0 +1,17 @@
+[ 
+    {
+        "name": "Cheeseburger",
+        "desc": "Freshly made sandwich with veggies and cheese",
+        "price": 7.0
+      },
+      {
+        "name": "Pasta",
+        "desc": "Italian pasta with rich tomato sauce",
+        "price": 5.5
+      },
+      {
+        "name": "Salad",
+        "desc": "Healthy green salad with dressing",
+        "price": 2.5
+      }
+]
